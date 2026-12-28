@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-label="Payanam: A road-trip planner that re-plans for where you'll be, not where you were.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1a30"/><stop offset="1" stop-color="#0b1222"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="599" height="269" rx="14" fill="url(#bg)" stroke="rgba(148,180,255,0.18)"/>
+  <text x="32" y="46" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#7dd6ff">Mobile and web app</text>
+  <text x="32" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#e9edf6">Payanam</text>
+  <text x="32" y="124" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" fill="#94a2bd">A road-trip planner that re-plans for</text><text x="32" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" fill="#94a2bd">where you'll be, not where you were.</text>
+  <line x1="32" y1="172" x2="568" y2="172" stroke="rgba(148,180,255,0.14)"/>
+  <text x="32" y="216" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="27" fill="#7dd6ff">3</text><text x="32" y="238" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a2bd">planning modes</text><text x="216" y="216" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="27" fill="#7dd6ff">3</text><text x="216" y="238" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a2bd">model fallback chain</text><text x="400" y="216" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="27" fill="#7dd6ff">0</text><text x="400" y="238" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a2bd">paid map APIs</text>
+  <path d="M440,76 C470,36 500,86 560,38" fill="none" stroke="rgba(148,180,255,0.4)" stroke-width="2" stroke-dasharray="5 5"/><circle cx="440" cy="76" r="5" fill="#070b14" stroke="#7dd6ff" stroke-width="2"/><circle cx="560" cy="38" r="4" fill="#8290aa"/><circle r="5" fill="#ff7a59"><animateMotion dur="4s" repeatCount="indefinite" path="M440,76 C470,36 500,86 560,38"/></circle>
+</svg>
